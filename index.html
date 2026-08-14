@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xinyi Zhang</title>
+  <link rel="icon" type="image/jpeg" href="images/profile.jpg">
+  <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --link: #1772d0;
+      --link-hover: #f09228;
+      --line: #dddddd;
+      --bg: #ffffff;
+    }
+    html { font-size: 16px; }
+    body {
+      font-family: 'Palatino Linotype', Palatino, Palladio, 'URW Palladio L', 'Book Antiqua', Georgia, serif;
+      font-size: 16px;
+      color: var(--text);
+      background: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { color: var(--link-hover); }
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    .heading {
+      font-size: 32px;
+      font-weight: 500;
+      text-align: center;
+      margin: 8px 0 28px;
+    }
+    .bio-wrap {
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+    }
+    .bio { flex: 1; line-height: 1.55; }
+    .portrait {
+      width: 170px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .links { margin-top: 10px; }
+    .section {
+      margin-top: 28px;
+    }
+    .section h2 {
+      font-size: 22px;
+      font-weight: 500;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 4px;
+      margin: 0 0 12px;
+    }
+    .news li { margin: 6px 0; }
+    .pub {
+      display: flex;
+      gap: 16px;
+      margin: 18px 0 22px;
+      align-items: flex-start;
+    }
+    .thumb {
+      width: 160px;
+      height: auto;
+      border-radius: 4px;
+      flex-shrink: 0;
+      box-sizing: border-box;
+    }
+    video.thumb,
+    img.thumb {
+      object-fit: contain;
+      padding: 0;
+      background: #111;
+      display: block;
+    }
+    .pub-body { line-height: 1.45; }
+    .pub-title { font-weight: 700; }
+    .venue { font-style: italic; color: var(--muted); }
+    .pub-abs {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #777;
+      line-height: 1.4;
+    }
+    .note { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+    .orgs {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      margin: 16px 0 8px;
+    }
+    .org {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 140px;
+      text-align: center;
+      color: inherit;
+    }
+    .org:hover {
+      color: inherit;
+    }
+    .org-logo {
+      display: block;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .org-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .org:hover .org-logo {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+    }
+    .org-name {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.35;
+      color: var(--text);
+    }
+    .footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    ul.plain { padding-left: 18px; margin: 0; }
+    @media (max-width: 720px) {
+      .bio-wrap, .pub { flex-direction: column; }
+      .portrait { width: 140px; height: 140px; }
+      .thumb { width: 100%; height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1 class="heading">Xinyi Zhang</h1>
+
+    <div class="bio-wrap">
+      <div class="bio">
+        Welcome to my homepage! My name is <b>Xinyi Zhang</b>.
+        I am a Master's student at the
+        School of Computer Science,
+        Beijing Institute of Technology (BIT).
+        <br><br>
+        I work on <b>reinforcement learning</b> and <b>robot manipulation</b>,
+        with interests in embodied intelligence, real-world RL, and end-to-end robot learning.
+        My goal is to build agents that can explore on their own and keep learning over time,
+        so robots can adapt to messy environments and solve a wide range of tasks with little human supervision.
+        <div class="links">
+          <a href="mailto:xinyi9283@gmail.com">Email</a>&nbsp;/&nbsp;
+          <a href="https://github.com/zxylijinbu" target="_blank" rel="noopener">Github</a>&nbsp;/&nbsp;
+          <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
+        </div>
+      </div>
+      <img class="portrait" src="images/profile.jpg" alt="Xinyi Zhang">
+    </div>
+
+    <div class="section">
+      <h2>Experience</h2>
+      <div class="orgs">
+        <a class="org" href="https://www.bit.edu.cn/" target="_blank" rel="noopener">
+          <span class="org-logo">
+            <img src="images/bit.png" alt="Beijing Institute of Technology">
+          </span>
+          <span class="org-name">BIT</span>
+        </a>
+        <a class="org" href="https://x-humanoid.com/" target="_blank" rel="noopener">
+          <span class="org-logo">
+            <img src="images/x-humanoid.jpeg" alt="X-Humanoid">
+          </span>
+          <span class="org-name">X-Humanoid</span>
+        </a>
+      </div>
+    </div>
+
+
+    <div class="section">
+      <h2>News</h2>
+      <ul class="news">
+        <li><b></b>2025.12:</b> 👀 We release “Real-world reinforcement learning from suboptimal interventions”  for efficient real-world robot manipulation via RL.  </li>
+        <li><b></b>2025.06:</b> 🎉 Our paper “Training-free generation of temporally consistent rewards from vlm” has been accepted to ICCV 2025. </li>
+      </ul>
+    </div>
+
+    <div class="section" id="publications">
+      <h2>Publications</h2>
+      <p class="note">
+        * Equal contribution.&nbsp;&nbsp; <sup>&#8224</sup> Project leader.&nbsp;&nbsp; <sup>✉</sup> Corresponding author.&nbsp;&nbsp;
+      </p>
+
+      <div class="pub">
+        <img class="thumb" src="images/silri.png" alt="SiLRI">
+        <div class="pub-body">
+          <div class="pub-title">
+            Real-world reinforcement learning from suboptimal interventions
+          </div>
+          <div>Yinuo Zhao, Huiqian Jin, Lechun Jiang, <b>Xinyi Zhang</b>, Kun Wu, Pei Ren, Zhiyuan Xu<sup>&#8224</sup>, Zhengping Che<sup>&#8224</sup>, Lei Sun, Dapeng Wu, Chi Harold Liu, Jian Tang<sup>✉</sup>.
+          </div>
+          <div class="venue">arXiv, 2025</div>
+          <div>
+            <a href="https://arxiv.org/pdf/2512.24288" target="_blank" rel="noopener">[paper]</a>
+            <a href="https://github.com/nuomizai/HIL-RL" target="_blank" rel="noopener">[code]</a>
+            <a href="https://silri-rl.github.io/" target="_blank" rel="noopener">[website]</a>
+          </div>
+          <div class="pub-abs">
+            SiLRI uses a learnable state-wise Lagrange multiplier to balance imitation and RL under suboptimal expert interventions, cutting the time to 90% success by at least 50% versus HIL-SERL and reaching 100% success on long-horizon tasks.
+          </div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <video class="thumb" autoplay muted loop playsinline>
+          <source src="videos/T2-VLM.mp4" type="video/mp4">
+        </video>
+        <div class="pub-body">
+          <div class="pub-title">
+            Training-free generation of temporally consistent rewards from vlm
+          </div>
+          <div>Yinuo Zhao, Jiale Yuan, Zhiyuan Xu, Xiaoshuai Hao, <b>Xinyi Zhang</b>, Kun Wu, Zhengping Che, Chi Harold Liu<sup>✉</sup>, Jian Tang<sup>✉</sup>. </div>
+          <div class="venue">ICCV 2025</div>
+          <div>
+            <a href="https://arxiv.org/pdf/2507.04789" target="_blank" rel="noopener">[paper]</a>
+            <a href="http://github.com/nuomizai/T2VLM" target="_blank" rel="noopener">[code]</a>
+            <a href="https://t2-vlm.github.io/" target="_blank" rel="noopener">[website]</a>
+          </div>
+          <div class="pub-abs">
+            T<sup>2</sup>-VLM is a training-free framework that pairs spatially-aware subgoals with Bayesian tracking to generate temporally consistent VLM rewards for robot manipulation, improving long-horizon control and failure recovery at lower cost.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer">
+      Website inspired by
+      <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron</a>
+    </p>
+  </div>
+</body>
+</html>
